@@ -5,15 +5,20 @@ Given an Activity table recording player logins (player_id, device_id, event_dat
 
 ## Table Schema
 
-Column	         |           Type	                 |     Description
+Column	                         |             Type	                |     Description
 
-player_id	       |             int	               |      Player identifier 
 
-device_id	       |             int	               |         Device used
+player_id	                       |             int	               |      Player identifier 
 
-event_date	     |             date	               |       Date of login/activity
 
-games_played	   |             int	               |        Games played before logout (may be 0)
+device_id	                       |             int	               |         Device used
+
+
+event_date	                     |             date	               |       Date of login/activity
+
+
+games_played	                   |             int	               |        Games played before logout (may be 0)
+
 
 Primary key: (player_id, event_date) — each player has at most one record per day.
 
